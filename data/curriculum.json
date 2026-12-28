@@ -1,0 +1,668 @@
+[
+  {
+    "episode": 1,
+    "year_label": "公元前 3100 年",
+    "year_short": "3100 BC",
+    "era": "上古文明 · 古埃及",
+    "region": "北非 · 尼罗河",
+    "title": "【世界史01】公元前3100年：人类第一个统一帝国如何诞生？ #Shorts",
+    "description_extra": "公元前3100年左右，法老纳尔迈统一了上埃及与下埃及，开启了延续三千年的古埃及法老时代。",
+    "tags": ["世界历史", "古埃及", "公元前", "历史科普", "一分钟学历史", "Shorts"],
+    "scenes": [
+      {
+        "narration": "五千年前，人类历史上第一个真正意义上的统一大国诞生了！",
+        "visual_query": "Pyramids of Giza Egypt ancient",
+        "key_label": "公元前 3100 年 · 尼罗河流域"
+      },
+      {
+        "narration": "在公元前3100年左右，埃及还分裂成南方的上埃及和北方的下埃及。",
+        "visual_query": "Nile River ancient Egypt map",
+        "key_label": "上埃及 vs 下埃及"
+      },
+      {
+        "narration": "国王纳尔迈率军北上，把两顶王冠合二为一，成为埃及第一位法老。",
+        "visual_query": "Narmer Palette Egypt museum",
+        "key_label": "纳尔迈调色板 · 统一见证"
+      },
+      {
+        "narration": "与此同时，象形文字与尼罗河灌溉体系迅速成熟，孕育出金字塔文明。",
+        "visual_query": "Egyptian hieroglyphs temple wall",
+        "key_label": "圣书体象形文字"
+      },
+      {
+        "narration": "这就是世界史的起点之一。下一集，我们去看两河流域的第一部成文法典！",
+        "visual_query": "Sphinx Giza Egypt",
+        "key_label": "关注追更 · 从公元前到公元后"
+      }
+    ]
+  },
+  {
+    "episode": 2,
+    "year_label": "公元前 1750 年",
+    "year_short": "1750 BC",
+    "era": "上古文明 · 古巴比伦",
+    "region": "西亚 · 两河流域",
+    "title": "【世界史02】公元前1750年：以眼还眼！《汉谟拉比法典》有多狠？ #Shorts",
+    "description_extra": "古巴比伦国王汉谟拉比颁布了著名的《汉谟拉比法典》，刻在黑色玄武岩石碑上，至今保存于卢浮宫。",
+    "tags": ["世界历史", "古巴比伦", "汉谟拉比法典", "历史科普", "公元前", "Shorts"],
+    "scenes": [
+      {
+        "narration": "“以眼还眼，以牙还牙”，你知道这句话最早刻在三千七百年前的石头上吗？",
+        "visual_query": "Code of Hammurabi stele Louvre",
+        "key_label": "公元前 1750 年 · 古巴比伦"
+      },
+      {
+        "narration": "公元前1750年，古巴比伦国王汉谟拉比统一两河流域，颁布了282条法律。",
+        "visual_query": "Hammurabi Babylonia relief",
+        "key_label": "282 条成文法典"
+      },
+      {
+        "narration": "法典用楔形文字刻在两米多高的黑色玄武岩上，让所有臣民都能看见。",
+        "visual_query": "Cuneiform tablet Mesopotamia",
+        "key_label": "楔形文字石碑"
+      },
+      {
+        "narration": "建筑师盖塌房子砸死房主，建筑师就要抵命，这就是最早的同态复仇原则。",
+        "visual_query": "Ishtar Gate Babylon Pergamon",
+        "key_label": "同态复仇 · 法治萌芽"
+      },
+      {
+        "narration": "虽然它严格区分贵族与奴隶，却奠定了人类成文法的基石。你觉得这种法律公平吗？",
+        "visual_query": "Mesopotamia ziggurat Ur",
+        "key_label": "评论区聊聊你的看法"
+      }
+    ]
+  },
+  {
+    "episode": 3,
+    "year_label": "公元前 1046 年",
+    "year_short": "1046 BC",
+    "era": "东亚青铜时代 · 西周",
+    "region": "东亚 · 中原",
+    "title": "【世界史03】公元前1046年：武王伐纣，如何改写东亚三千年格局？ #Shorts",
+    "description_extra": "公元前1046年牧野之战后，周朝建立分封制与礼乐制度，深刻影响了中国及东亚文化。",
+    "tags": ["世界历史", "中国历史", "西周", "青铜器", "公元前", "Shorts"],
+    "scenes": [
+      {
+        "narration": "公元前1046年，一场清晨爆发的决战，彻底终结了商朝六百年统治！",
+        "visual_query": "Shang Zhou bronze ding vessel",
+        "key_label": "公元前 1046 年 · 牧野之战"
+      },
+      {
+        "narration": "周武王率领联军在牧野击败商纣王，建立西周，开启了礼乐文明时代。",
+        "visual_query": "Chinese ancient bronze ritual vessel",
+        "key_label": "礼乐制度与青铜铭文"
+      },
+      {
+        "narration": "为了治理辽阔疆域，周天子推行分封制，把土地封给宗室和功臣诸侯。",
+        "visual_query": "Western Zhou bronze bell",
+        "key_label": "分封制 · 普天之下莫非王土"
+      },
+      {
+        "narration": "西周还提出“天命靡常，惟德是辅”，意思是统治者失德就会失去天命。",
+        "visual_query": "Oracle bone script ancient China",
+        "key_label": "天命观的诞生"
+      },
+      {
+        "narration": "这一思想至今影响着东亚政治文化。下一集，我们飞去地中海看古希腊城邦！",
+        "visual_query": "Great Wall Yellow River China landscape",
+        "key_label": "关注追更 · 全球编年史"
+      }
+    ]
+  },
+  {
+    "episode": 4,
+    "year_label": "公元前 490 年",
+    "year_short": "490 BC",
+    "era": "古典时代 · 古希腊",
+    "region": "欧洲 · 爱琴海",
+    "title": "【世界史04】公元前490年：马拉松长跑，竟源于一场以少胜多的血战！ #Shorts",
+    "description_extra": "公元前490年马拉松战役，雅典重装步兵击败波斯帝国远征军，保卫了古希腊文明。",
+    "tags": ["世界历史", "古希腊", "马拉松战役", "波斯帝国", "历史科普", "Shorts"],
+    "scenes": [
+      {
+        "narration": "你知道为什么马拉松比赛是42公里吗？一切源于公元前490年的一场生死决战！",
+        "visual_query": "Parthenon Acropolis Athens Greece",
+        "key_label": "公元前 490 年 · 马拉松战役"
+      },
+      {
+        "narration": "当时横跨亚非欧的波斯帝国，派出数万大军渡海进攻小小的雅典城邦。",
+        "visual_query": "Persepolis Persian Empire relief",
+        "key_label": "波斯帝国 vs 雅典城邦"
+      },
+      {
+        "narration": "面对强敌，一万名雅典重装步兵排成密集方阵，两翼包抄击溃了波斯军队。",
+        "visual_query": "Greek hoplite phalanx vase",
+        "key_label": "希腊重装步兵方阵"
+      },
+      {
+        "narration": "传说传令兵菲迪皮茨一路狂奔回雅典，喊出“我们赢了”后力竭倒下。",
+        "visual_query": "Ancient Greek soldier bronze statue",
+        "key_label": "“我们赢了！”"
+      },
+      {
+        "narration": "这场胜利保住了雅典民主与西方哲学火种。如果波斯赢了，世界会怎样？",
+        "visual_query": "Acropolis Athens sunset",
+        "key_label": "在评论区说出你的脑洞"
+      }
+    ]
+  },
+  {
+    "episode": 5,
+    "year_label": "公元前 334 年",
+    "year_short": "334 BC",
+    "era": "希腊化时代 · 马其顿",
+    "region": "欧亚非交界",
+    "title": "【世界史05】公元前334年：22岁出征！亚历山大如何十年打穿三大洲？ #Shorts",
+    "description_extra": "马其顿国王亚历山大大帝东征十年，灭亡波斯帝国，开启东西方文化融合的希腊化时代。",
+    "tags": ["世界历史", "亚历山大大帝", "马其顿", "希腊化时代", "公元前", "Shorts"],
+    "scenes": [
+      {
+        "narration": "二十二岁出征，十年未尝一败，他几乎征服了当时西方已知的全部世界！",
+        "visual_query": "Alexander Mosaic Pompeii",
+        "key_label": "公元前 334 年 · 亚历山大东征"
+      },
+      {
+        "narration": "公元前334年，马其顿国王亚历山大率领三万五千名精锐渡海东征波斯。",
+        "visual_query": "Alexander the Great bust marble",
+        "key_label": "马其顿长枪方阵"
+      },
+      {
+        "narration": "他先后横扫小亚细亚、埃及、波斯帝国，一路打到印度河流域才止步。",
+        "visual_query": "Alexandria Egypt ancient lighthouse",
+        "key_label": "横跨欧亚非三大洲"
+      },
+      {
+        "narration": "更深远的是，他建起七十多座城市，把希腊科学、建筑和艺术带到东方。",
+        "visual_query": "Gandhara Buddha Greco Buddhist statue",
+        "key_label": "东西方文明大融合"
+      },
+      {
+        "narration": "三十二岁英年早逝后帝国分裂，但“希腊化时代”彻底改变了欧亚大陆！",
+        "visual_query": "Ancient Greek temple ruins",
+        "key_label": "下一集：东方的秦始皇统一！"
+      }
+    ]
+  },
+  {
+    "episode": 6,
+    "year_label": "公元前 221 年",
+    "year_short": "221 BC",
+    "era": "大一统帝国 · 秦朝",
+    "region": "东亚 · 中国",
+    "title": "【世界史06】公元前221年：秦始皇统一六国，为何影响中国两千年？ #Shorts",
+    "description_extra": "公元前221年嬴政灭六国建立秦朝，推行郡县制、书同文、车同轨，奠定中华大一统格局。",
+    "tags": ["世界历史", "秦始皇", "兵马俑", "中国历史", "公元前", "Shorts"],
+    "scenes": [
+      {
+        "narration": "公元前221年，东亚大陆结束了五百年战乱，迎来了第一位“皇帝”！",
+        "visual_query": "Terracotta Army Xi'an China",
+        "key_label": "公元前 221 年 · 秦灭六国"
+      },
+      {
+        "narration": "秦王嬴政横扫齐楚燕韩赵魏六国，建立起中央集权的秦帝国。",
+        "visual_query": "Qin Shi Huang statue portrait",
+        "key_label": "废分封 · 行郡县"
+      },
+      {
+        "narration": "他下令书同文、车同轨、统一度量衡和货币，让各地语言不同却能读懂同一种文字。",
+        "visual_query": "Qin dynasty bronze coin Ban Liang",
+        "key_label": "书同文 · 车同轨"
+      },
+      {
+        "narration": "为了抵御北方游牧民族，秦朝把各国旧长城连成一线，筑起万里长城。",
+        "visual_query": "Great Wall of China mountains",
+        "key_label": "万里长城雏形"
+      },
+      {
+        "narration": "秦朝虽只存在十五年，但“大一统”的制度蓝图延续了两千多年！",
+        "visual_query": "Terracotta Warriors closeup",
+        "key_label": "关注追更 · 即将进入公元纪年"
+      }
+    ]
+  },
+  {
+    "episode": 7,
+    "year_label": "公元前 44 年",
+    "year_short": "44 BC",
+    "era": "古典时代 · 古罗马",
+    "region": "欧洲 · 意大利",
+    "title": "【世界史07】公元前44年：凯撒身中23刀！罗马共和国为何走向帝国？ #Shorts",
+    "description_extra": "公元前44年3月15日，尤利乌斯·凯撒在元老院遇刺，直接引发内战并催生了罗马帝国。",
+    "tags": ["世界历史", "古罗马", "凯撒大帝", "历史科普", "公元前", "Shorts"],
+    "scenes": [
+      {
+        "narration": "公元前44年3月15日，罗马元老院内刀光一闪，彻底改写了欧洲历史！",
+        "visual_query": "Death of Julius Caesar painting",
+        "key_label": "公元前 44 年 · 三月十五日"
+      },
+      {
+        "narration": "战功赫赫的统帅凯撒成为终身独裁官，引发了保守派元老的极度恐惧。",
+        "visual_query": "Julius Caesar bust marble",
+        "key_label": "尤利乌斯·凯撒"
+      },
+      {
+        "narration": "六十多名元老联手行刺，连他最信任的布鲁图斯也拔出了匕首，凯撒身中二十三刀。",
+        "visual_query": "Roman Forum ruins Rome Italy",
+        "key_label": "罗马元老院暗杀"
+      },
+      {
+        "narration": "刺客本想拯救罗马共和国，结果反而引爆内战，把凯撒养子屋大维推上皇位。",
+        "visual_query": "Augustus of Prima Porta statue",
+        "key_label": "奥古斯都 · 罗马帝国诞生"
+      },
+      {
+        "narration": "从此，横跨地中海的罗马帝国正式登场。下一集，我们跨过公元元年！",
+        "visual_query": "Colosseum Rome Italy ancient",
+        "key_label": "公元前(BC) → 公元后(AD)！"
+      }
+    ]
+  },
+  {
+    "episode": 8,
+    "year_label": "公元 1 年",
+    "year_short": "1 AD",
+    "era": "纪元转折 · 丝绸之路",
+    "region": "欧亚大陆",
+    "title": "【世界史08】公元元年！当西方进入罗马帝国，东方和世界正在发生什么？ #Shorts",
+    "description_extra": "公元1年，西方的罗马帝国与东方的汉朝隔着丝绸之路遥相呼应，开启人类公元纪年。",
+    "tags": ["世界历史", "公元元年", "丝绸之路", "汉朝", "罗马帝国", "Shorts"],
+    "scenes": [
+      {
+        "narration": "终于跨进公元后了！公元1年的地球上，东西方两大帝国正遥相辉映。",
+        "visual_query": "Silk Road ancient trade caravan map",
+        "key_label": "公元 1 年 · 公元纪年起点"
+      },
+      {
+        "narration": "在地中海，罗马帝国正享受着“罗马和平”，修筑起通向四方的石板大道。",
+        "visual_query": "Roman aqueduct Pont du Gard",
+        "key_label": "西方：罗马帝国"
+      },
+      {
+        "narration": "在东方，中国处于汉朝时期，长安城繁华无比，丝绸、铁器和造纸术正在酝酿。",
+        "visual_query": "Han dynasty terracotta horse China",
+        "key_label": "东方：大汉王朝"
+      },
+      {
+        "narration": "连接两端的正是丝绸之路，驼队穿越沙漠，把中国的丝绸与西方的玻璃香料相连。",
+        "visual_query": "Dunhuang Mogao Caves Silk Road",
+        "key_label": "丝绸之路大动脉"
+      },
+      {
+        "narration": "公元前看文明起源，公元后看世界互联。点赞收藏，带你一口气学完两千年世界史！",
+        "visual_query": "Ancient world map Eurasia",
+        "key_label": "关注追更 · 公元后篇章开启"
+      }
+    ]
+  },
+  {
+    "episode": 9,
+    "year_label": "公元 79 年",
+    "year_short": "79 AD",
+    "era": "古罗马时代 · 庞贝",
+    "region": "欧洲 · 意大利",
+    "title": "【世界史09】公元79年：18小时被活埋！庞贝古城如何瞬间凝固在火山灰下？ #Shorts",
+    "description_extra": "公元79年维苏威火山剧烈喷发，繁华的罗马城市庞贝在不到一天内被埋葬，成为研究古罗马的活化石。",
+    "tags": ["世界历史", "庞贝古城", "维苏威火山", "古罗马", "历史科普", "Shorts"],
+    "scenes": [
+      {
+        "narration": "公元79年的一天下午，一座繁华的罗马海滨城市，在十八小时内从地图上消失！",
+        "visual_query": "Pompeii ruins Mount Vesuvius",
+        "key_label": "公元 79 年 · 庞贝古城"
+      },
+      {
+        "narration": "沉睡数百年的维苏威火山突然剧烈喷发，炽热火山灰柱冲上三十公里高空。",
+        "visual_query": "Eruption of Vesuvius painting",
+        "key_label": "维苏威火山大喷发"
+      },
+      {
+        "narration": "厚达六米的火山灰与碎石倾泻而下，瞬间吞没了来不及逃离的庞贝与赫库兰尼姆。",
+        "visual_query": "Pompeii street ancient Roman",
+        "key_label": "六米厚火山灰掩埋"
+      },
+      {
+        "narration": "一千七百年后考古学家挖开灰层，面包房、壁画、酒馆竟然完好如初！",
+        "visual_query": "Pompeii fresco wall painting",
+        "key_label": "古罗马生活的“时间胶囊”"
+      },
+      {
+        "narration": "灾难让庞贝沉寂，却替人类完整保存了两千年前的古罗马日常。太震撼了！",
+        "visual_query": "Pompeii amphitheatre ruins",
+        "key_label": "下一集：改变人类文明的造纸术"
+      }
+    ]
+  },
+  {
+    "episode": 10,
+    "year_label": "公元 105 年",
+    "year_short": "105 AD",
+    "era": "东汉科技 · 造纸术",
+    "region": "东亚 · 洛阳",
+    "title": "【世界史10】公元105年：蔡伦改进造纸术，如何引爆人类知识大爆炸？ #Shorts",
+    "description_extra": "公元105年东汉蔡伦总结前人经验改进造纸术，让廉价轻便的纸张最终传遍阿拉伯与欧洲。",
+    "tags": ["世界历史", "造纸术", "蔡伦", "东汉", "人类发明", "Shorts"],
+    "scenes": [
+      {
+        "narration": "在纸张普及前，读书有多贵？竹简重到要拉车，羊皮纸贵到只有贵族买得起！",
+        "visual_query": "Ancient Chinese bamboo slips",
+        "key_label": "公元 105 年 · 东汉洛阳"
+      },
+      {
+        "narration": "公元105年，东汉官员蔡伦总结前人工艺，用树皮、麻头、破布和旧渔网造出新纸。",
+        "visual_query": "Traditional Chinese papermaking",
+        "key_label": "蔡伦改进造纸术"
+      },
+      {
+        "narration": "这种纸又轻又便宜，很快取代竹简与丝帛，让书籍和知识大规模传播成为可能。",
+        "visual_query": "Ancient Chinese calligraphy scroll",
+        "key_label": "知识成本暴降"
+      },
+      {
+        "narration": "后来造纸术经丝绸之路传到中亚、阿拉伯世界，再传入欧洲，助推了文艺复兴！",
+        "visual_query": "Medieval illuminated manuscript book",
+        "key_label": "传遍全球的四大发明"
+      },
+      {
+        "narration": "可以说，没有这项发明，就没有现代教育与科学革命。你最佩服哪项古代发明？",
+        "visual_query": "Ancient library scrolls books",
+        "key_label": "评论区告诉我"
+      }
+    ]
+  },
+  {
+    "episode": 11,
+    "year_label": "公元 476 年",
+    "year_short": "476 AD",
+    "era": "中世纪开端 · 西罗马灭亡",
+    "region": "欧洲 · 罗马",
+    "title": "【世界史11】公元476年：西罗马帝国轰然倒塌，欧洲为何步入千年“中世纪”？ #Shorts",
+    "description_extra": "公元476年，日耳曼首领废黜最后一位西罗马皇帝，标志欧洲古典时代结束与中世纪开始。",
+    "tags": ["世界历史", "西罗马帝国", "中世纪", "欧洲历史", "历史科普", "Shorts"],
+    "scenes": [
+      {
+        "narration": "公元476年，统治地中海数百年的西罗马帝国，被一位十六岁少年画上了句号！",
+        "visual_query": "Fall of the Roman Empire painting",
+        "key_label": "公元 476 年 · 西罗马灭亡"
+      },
+      {
+        "narration": "长期内战、通货膨胀加上日耳曼民族大迁徙，早已让西罗马千疮百孔。",
+        "visual_query": "Sack of Rome painting Vandals",
+        "key_label": "民族大迁徙冲击"
+      },
+      {
+        "narration": "这一年，日耳曼雇佣兵首领奥多亚塞废黜了末代皇帝罗慕路斯·奥古斯都。",
+        "visual_query": "Roman Empire map split East West",
+        "key_label": "帝国分裂 · 东罗马延续"
+      },
+      {
+        "narration": "西欧从此分裂为众多封建王国，进入长达一千年的“中世纪”骑士与城堡时代。",
+        "visual_query": "Medieval European castle stone",
+        "key_label": "中世纪拉开序幕"
+      },
+      {
+        "narration": "而东部的拜占庭帝国则又顽强延续了一千年！下一集，看东方的盛世大唐！",
+        "visual_query": "Hagia Sophia Istanbul Byzantine",
+        "key_label": "关注追更 · 全球同步编年"
+      }
+    ]
+  },
+  {
+    "episode": 12,
+    "year_label": "公元 618 年",
+    "year_short": "618 AD",
+    "era": "东亚盛世 · 大唐",
+    "region": "东亚 · 长安",
+    "title": "【世界史12】公元618年：百万人口长安城！大唐为何被称为世界中心？ #Shorts",
+    "description_extra": "公元618年唐朝建立，长安成为当时世界最大的国际化大都市，文化远播日本、朝鲜与中亚。",
+    "tags": ["世界历史", "唐朝", "长安", "盛唐", "历史科普", "Shorts"],
+    "scenes": [
+      {
+        "narration": "当欧洲还在城堡割据时，公元七世纪的东方已经崛起了一座百万人口的超级都市！",
+        "visual_query": "Giant Wild Goose Pagoda Xi'an Tang",
+        "key_label": "公元 618 年 · 大唐建立"
+      },
+      {
+        "narration": "公元618年唐朝建立，随后迎来贞观之治与开元盛世，国力达到古代巅峰。",
+        "visual_query": "Tang dynasty tri-color glazed camel",
+        "key_label": "唐三彩 · 丝路胡商"
+      },
+      {
+        "narration": "首都长安规划严整，聚集了来自波斯、阿拉伯、印度、日本与新罗的使节与商人。",
+        "visual_query": "Tang dynasty court painting ladies",
+        "key_label": "万国来朝的国际都市"
+      },
+      {
+        "narration": "诗歌、律法、建筑与茶文化传遍东亚，至今海外华人街仍被称为“唐人街”。",
+        "visual_query": "Ancient Chinese pagoda architecture",
+        "key_label": "深远影响东亚文化圈"
+      },
+      {
+        "narration": "几乎同一时期，阿拉伯帝国也在西亚崛起，开启伊斯兰黄金时代！我们下集见！",
+        "visual_query": "Silk Road desert dunes sunset",
+        "key_label": "关注追更 · 下一集阿拉伯黄金时代"
+      }
+    ]
+  },
+  {
+    "episode": 13,
+    "year_label": "公元 830 年",
+    "year_short": "830 AD",
+    "era": "伊斯兰黄金时代 · 巴格达",
+    "region": "西亚 · 巴格达",
+    "title": "【世界史13】公元830年：巴格达“智慧宫”，如何替全人类保存科学火种？ #Shorts",
+    "description_extra": "阿拔斯王朝在巴格达建立智慧宫，汇集各国学者翻译古希腊、波斯和印度典籍，诞生了代数学。",
+    "tags": ["世界历史", "伊斯兰黄金时代", "智慧宫", "代数学", "历史科普", "Shorts"],
+    "scenes": [
+      {
+        "narration": "你每天用的阿拉伯数字和“代数”一词，竟然都和一千二百年前的一座图书馆有关！",
+        "visual_query": "Abbasid Baghdad scholars manuscript",
+        "key_label": "公元 830 年 · 巴格达智慧宫"
+      },
+      {
+        "narration": "公元九世纪，阿拔斯王朝在巴格达建立“智慧宫”，重金邀请全球学者前来研究。",
+        "visual_query": "Islamic astrolabe brass astronomy",
+        "key_label": "伊斯兰黄金时代"
+      },
+      {
+        "narration": "学者们把古希腊、波斯、印度的哲学、医学和天文著作全部翻译并加以突破。",
+        "visual_query": "Al-Khwarizmi algebra manuscript",
+        "key_label": "花拉子密 · 代数学之父"
+      },
+      {
+        "narration": "数学家花拉子密写下代数专著，他的名字更演变成为现代计算机的“算法”一词！",
+        "visual_query": "Islamic geometric architecture dome",
+        "key_label": "Algorithm = 算法"
+      },
+      {
+        "narration": "没有这座东西方知识桥梁，欧洲文艺复兴或许会推迟数百年！点赞收藏涨知识！",
+        "visual_query": "Ancient astronomy star map",
+        "key_label": "下一集：席卷欧亚的蒙古帝国"
+      }
+    ]
+  },
+  {
+    "episode": 14,
+    "year_label": "公元 1206 年",
+    "year_short": "1206 AD",
+    "era": "草原风暴 · 蒙古帝国",
+    "region": "欧亚大陆",
+    "title": "【世界史14】公元1206年：铁木真称汗，蒙古铁骑如何打通整个欧亚大陆？ #Shorts",
+    "description_extra": "公元1206年成吉思汗统一蒙古草原，建立历史上版图最辽阔的连续陆地帝国。",
+    "tags": ["世界历史", "成吉思汗", "蒙古帝国", "历史科普", "世界史", "Shorts"],
+    "scenes": [
+      {
+        "narration": "公元1206年，漠北草原上的一次大会，即将震撼整个亚欧大陆！",
+        "visual_query": "Genghis Khan portrait Taipei museum",
+        "key_label": "公元 1206 年 · 成吉思汗"
+      },
+      {
+        "narration": "铁木真统一蒙古各部，被尊为“成吉思汗”，建立起纪律严明的骑兵军团。",
+        "visual_query": "Mongol cavalry battle miniature painting",
+        "key_label": "横扫欧亚的轻骑兵"
+      },
+      {
+        "narration": "短短几十年间，蒙古帝国版图东起太平洋，西抵多瑙河，成为史上最大陆地帝国。",
+        "visual_query": "Mongol Empire map Eurasia",
+        "key_label": "人类史上最大连续陆地帝国"
+      },
+      {
+        "narration": "战争带来惨重破坏，但“蒙古和平”也意外打通了欧亚驿站，迎来马可波罗东游。",
+        "visual_query": "Marco Polo caravan manuscript",
+        "key_label": "火药与印刷术西传"
+      },
+      {
+        "narration": "火药、指南针与印刷术加速西传，直接为欧洲的崛起埋下伏笔！",
+        "visual_query": "Mongolian steppe horses landscape",
+        "key_label": "下一集：欧洲文艺复兴！"
+      }
+    ]
+  },
+  {
+    "episode": 15,
+    "year_label": "公元 1450 年",
+    "year_short": "1450 AD",
+    "era": "思想觉醒 · 文艺复兴",
+    "region": "欧洲 · 意大利与德国",
+    "title": "【世界史15】公元1450年：文艺复兴+古登堡印刷术，如何重启人类现代文明？ #Shorts",
+    "description_extra": "15世纪意大利文艺复兴兴起，加上古登堡金属活字印刷术，让科学与人文主义席卷欧洲。",
+    "tags": ["世界历史", "文艺复兴", "达芬奇", "古登堡印刷术", "历史科普", "Shorts"],
+    "scenes": [
+      {
+        "narration": "十五世纪的欧洲，一场思想大解放与一项机械发明，彻底终结了中世纪！",
+        "visual_query": "Florence Cathedral Duomo Italy",
+        "key_label": "公元 1450 年 · 佛罗伦萨"
+      },
+      {
+        "narration": "意大利佛罗伦萨掀起了“文艺复兴”，达·芬奇、米开朗基罗重新高举人文主义大旗。",
+        "visual_query": "Vitruvian Man Leonardo da Vinci",
+        "key_label": "人文主义觉醒"
+      },
+      {
+        "narration": "几乎同时，德国工匠古登堡发明金属活字印刷机，把印书速度提升了上百倍！",
+        "visual_query": "Gutenberg printing press Bible",
+        "key_label": "古登堡印刷术"
+      },
+      {
+        "narration": "从此知识不再被教会垄断，新思想、科学论文和航海地图迅速传遍千家万户。",
+        "visual_query": "School of Athens Raphael painting",
+        "key_label": "科学革命的前夜"
+      },
+      {
+        "narration": "思想解放后，欧洲人的目光投向了未知的大海。下一集：1492年大航海时代！",
+        "visual_query": "Renaissance Venice painting",
+        "key_label": "关注追更 · 全球史连载"
+      }
+    ]
+  },
+  {
+    "episode": 16,
+    "year_label": "公元 1492 年",
+    "year_short": "1492 AD",
+    "era": "地理大发现 · 大航海时代",
+    "region": "大西洋 · 美洲",
+    "title": "【世界史16】公元1492年：哥伦布横渡大西洋，如何把地球连成一个整体？ #Shorts",
+    "description_extra": "1492年哥伦布抵达美洲，开启哥伦布大交换与全球贸易时代，也深刻改变了美洲命运。",
+    "tags": ["世界历史", "大航海时代", "哥伦布", "全球化", "历史科普", "Shorts"],
+    "scenes": [
+      {
+        "narration": "公元1492年，三艘西班牙帆船一路向西，意外撞开了全球化的大门！",
+        "visual_query": "Christopher Columbus ships Santa Maria",
+        "key_label": "公元 1492 年 · 横渡大西洋"
+      },
+      {
+        "narration": "哥伦布原本想寻找通往印度和中国的新航路，却登上了美洲巴哈马群岛。",
+        "visual_query": "Landing of Columbus painting",
+        "key_label": "新旧大陆首次相遇"
+      },
+      {
+        "narration": "随后爆发了“哥伦布大交换”：土豆、玉米、辣椒和番茄从美洲传遍亚洲和欧洲！",
+        "visual_query": "16th century world map Ortelius",
+        "key_label": "哥伦布大交换"
+      },
+      {
+        "narration": "但殖民扩张与天花等瘟疫，也给美洲原住民帝国带来了毁灭性的灾难。",
+        "visual_query": "Machu Picchu Inca Peru",
+        "key_label": "光荣与悲剧并存"
+      },
+      {
+        "narration": "从这一年起，各大洲不再孤立，真正意义上的“世界历史”开始了！",
+        "visual_query": "Age of Discovery sailing ship painting",
+        "key_label": "下一集：改变世界的工业革命"
+      }
+    ]
+  },
+  {
+    "episode": 17,
+    "year_label": "公元 1769 年",
+    "year_short": "1769 AD",
+    "era": "近代转折 · 工业革命",
+    "region": "欧洲 · 英国",
+    "title": "【世界史17】公元1769年：瓦特改良蒸汽机，如何把人类推入机器时代？ #Shorts",
+    "description_extra": "18世纪后期英国爆发工业革命，瓦特改良蒸汽机释放出前所未有的生产力，彻底改变人类生活。",
+    "tags": ["世界历史", "工业革命", "瓦特", "蒸汽机", "历史科普", "Shorts"],
+    "scenes": [
+      {
+        "narration": "几千年来人类靠人力、畜力和风力干活，直到公元1769年，一切被彻底颠覆！",
+        "visual_query": "Watt steam engine museum",
+        "key_label": "公元 1769 年 · 工业革命"
+      },
+      {
+        "narration": "英国发明家詹姆斯·瓦特改良出高效蒸汽机，煤炭燃烧变成了源源不断的动力。",
+        "visual_query": "Industrial Revolution factory smoke painting",
+        "key_label": "蒸汽时代降临"
+      },
+      {
+        "narration": "纺织厂、火车、蒸汽轮船相继出现，人类的生产力和旅行速度瞬间飙升十倍！",
+        "visual_query": "Early steam locomotive train historic",
+        "key_label": "火车与工厂诞生"
+      },
+      {
+        "narration": "城市人口暴涨，现代上班打卡制度出现，英国也一跃成为“日不落帝国”。",
+        "visual_query": "Victorian London historic bridge",
+        "key_label": "现代社会雏形"
+      },
+      {
+        "narration": "工业革命让我们拥有了现代生活，也开启了全球气候变化的序幕。你感受深吗？",
+        "visual_query": "Steamship historic painting ocean",
+        "key_label": "下一集：二十世纪的科技飞跃"
+      }
+    ]
+  },
+  {
+    "episode": 18,
+    "year_label": "公元 1969 年",
+    "year_short": "1969 AD",
+    "era": "现代史 · 太空时代",
+    "region": "地球 → 月球",
+    "title": "【世界史18】公元1969年：从泥板文字到登月脚印，人类走了整整五千年！ #Shorts",
+    "description_extra": "1969年阿波罗11号成功登月，阿姆斯特朗迈出人类历史上里程碑式的一步。",
+    "tags": ["世界历史", "阿波罗11号", "人类登月", "现代史", "历史科普", "Shorts"],
+    "scenes": [
+      {
+        "narration": "公元1969年7月20日，全球六亿人屏住呼吸，盯着黑白电视机见证奇迹！",
+        "visual_query": "Apollo 11 Moon landing Buzz Aldrin",
+        "key_label": "公元 1969 年 · 阿波罗 11 号"
+      },
+      {
+        "narration": "阿波罗11号飞船平稳降落在月球“静海”，阿姆斯特朗踩下人类第一个外星脚印。",
+        "visual_query": "Apollo 11 footprint on the Moon",
+        "key_label": "“这是我个人的一小步”"
+      },
+      {
+        "narration": "从公元前3100年尼罗河边的泥砖，到土星五号火箭冲出地球，人类只用了五千年。",
+        "visual_query": "Saturn V Apollo 11 launch",
+        "key_label": "五千年文明跨越"
+      },
+      {
+        "narration": "宇航员回望漆黑宇宙中那颗蓝色星球，人类第一次真正看清了自己共同的家园。",
+        "visual_query": "Earthrise Apollo 8 NASA",
+        "key_label": "地出 · 共同的家园"
+      },
+      {
+        "narration": "历史还在继续！关注我，接下来带你解锁更多公元前到现代的精彩历史细节！",
+        "visual_query": "Earth from space Apollo 17 Blue Marble",
+        "key_label": "订阅频道 · 每天学点世界史"
+      }
+    ]
+  }
+]
