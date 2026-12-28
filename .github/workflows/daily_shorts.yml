@@ -72,7 +72,7 @@ jobs:
       - name: Save chronological episode progress
         run: |
           git config user.name "History 101 Bot"
-          git config user.email "bot@users.noreply.github.com"
+          git config user.email "ccy2003731@gmail.com"
           git add data/state.json data/curriculum.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: record generated History 101 episode(s)"
