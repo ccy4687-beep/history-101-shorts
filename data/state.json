@@ -1,4 +1,10 @@
 {
-  "next_episode_index": 0,
-  "generated_episodes": []
+  "next_episode_index": 1,
+  "generated_episodes": [
+    {
+      "episode": 1,
+      "video_path": "History101_EP01_3100_BC.mp4",
+      "youtube_video_id": null
+    }
+  ]
 }
